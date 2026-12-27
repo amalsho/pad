@@ -1,0 +1,4 @@
+pad
+*.deb
+pad_*_amd64/
+pad_*_arm64/
